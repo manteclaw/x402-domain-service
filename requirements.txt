@@ -1,0 +1,8 @@
+# Dependencies actually imported by the shipped code:
+#   app.py              -> fastapi, uvicorn
+#   payment.py          -> eth-account
+#   test_end_to_end.py  -> requests, eth-account
+fastapi==0.136.1
+uvicorn[standard]==0.46.0
+eth-account==0.13.7
+requests==2.32.3
